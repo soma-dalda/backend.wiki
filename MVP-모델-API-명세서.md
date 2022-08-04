@@ -8,5 +8,6 @@ No | Method | URL | Description
 4 | PUT | /api/feed | 피드 게시물 수정
 5 | DELETE | /api/feed | 피드 게시물 삭제
 6 | PUT | /api/feed/{feedId} | 피드 게시물 좋아요
+7 | POST | /api/comment/{feedId} | 댓글 작성
 
 
