@@ -7,6 +7,6 @@ No | Method | URL | Description
 3 | POST | /api/feed | 피드 게시물 등록
 4 | PUT | /api/feed | 피드 게시물 수정
 5 | DELETE | /api/feed | 피드 게시물 삭제
-6 | PUT | /api/feed/like | 피드 게시물 좋아요
+6 | PUT | /api/feed/{feedId} | 피드 게시물 좋아요
 
 
